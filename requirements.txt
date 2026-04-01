@@ -1,0 +1,7 @@
+pandas
+numpy
+h5py
+matplotlib
+palom
+openslide-python
+openslide-bin  # Pre-compiled Windows DLLs - avoids source compilation on Windows

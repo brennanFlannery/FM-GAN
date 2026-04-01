@@ -1,0 +1,26 @@
+# Data folders
+patch_data/
+registrations/
+runs/
+
+# Secrets
+hf_token.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Claude
+.claude/
+
+# Trident
+.trident-src/
+
+# OS
+.DS_Store
+Thumbs.db
